@@ -40,6 +40,9 @@
 - **[CAMM2 vs MRDIMM: 사용자 관점부터 서버 아키텍처까지](wiki/camm2-vs-mrdimm.md)** · 별칭: CAMM2 MRDIMM 비교, 차세대 메모리 모듈, LPCAMM2와 MRDIMM · 수정: 2026-11-17 · 검토: 기술 개념·호환성 안내
   - RAM 기본 용어에서 CAMM2·LPCAMM2의 모듈 구조, MRDIMM의 랭크 다중화, PC·노트북·서버 적용 차이와 선택 기준까지 설명한다.
   - [문서 페이지](https://pododala.github.io/pododala/notes/camm2-vs-mrdimm/) · [직접 Markdown](https://raw.githubusercontent.com/pododala/pododala/main/wiki/camm2-vs-mrdimm.md)
+- **[양자내성암호(PQC): 개념부터 시스템 전환까지](wiki/post-quantum-cryptography.md)** · 별칭: 양자암호내성, Post-Quantum Cryptography, 양자내성암호 · 수정: 2026-12-03 · 검토: 기술 개념·도입 검토
+  - 양자컴퓨터의 기존 암호 위협, NIST 표준, QKD와의 차이, WEB-WAS-DB 적용 및 암호 민첩성을 설명한다.
+  - [문서 페이지](https://pododala.github.io/pododala/notes/post-quantum-cryptography/) · [직접 Markdown](https://raw.githubusercontent.com/pododala/pododala/main/wiki/post-quantum-cryptography.md)
 
 ## 게임
 

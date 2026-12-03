@@ -6,7 +6,7 @@
     "wiki/manifest.json",
     "wiki/relations.json"
   ],
-  "document_count": 7,
+  "document_count": 8,
   "documents": [
     {
       "id": "pododala-project-structure",
@@ -236,6 +236,38 @@
       "github_url": "https://github.com/pododala/pododala/blob/main/wiki/camm2-vs-mrdimm.md",
       "page_url": "https://pododala.github.io/pododala/notes/camm2-vs-mrdimm/",
       "app_url": "https://pododala.github.io/pododala/#camm2-vs-mrdimm"
+    },
+    {
+      "id": "post-quantum-cryptography",
+      "title": "양자내성암호(PQC): 개념부터 시스템 전환까지",
+      "aliases": [
+        "양자암호내성",
+        "Post-Quantum Cryptography",
+        "양자내성암호"
+      ],
+      "category": "IT",
+      "tags": [
+        "보안",
+        "양자내성암호",
+        "PQC",
+        "TLS",
+        "RSA",
+        "ML-KEM",
+        "ML-DSA",
+        "Java"
+      ],
+      "summary": "양자컴퓨터의 기존 암호 위협, NIST 표준, QKD와의 차이, WEB-WAS-DB 적용 및 암호 민첩성을 설명한다.",
+      "published": true,
+      "review_state": "needs_review",
+      "review_label": "기술 개념·도입 검토",
+      "last_updated_on": "2026-12-03",
+      "last_enriched_on": "2026-12-03",
+      "last_enriched_note": "explicitly_recorded",
+      "related_ids": [],
+      "markdown_url": "https://raw.githubusercontent.com/pododala/pododala/main/wiki/post-quantum-cryptography.md",
+      "github_url": "https://github.com/pododala/pododala/blob/main/wiki/post-quantum-cryptography.md",
+      "page_url": "https://pododala.github.io/pododala/notes/post-quantum-cryptography/",
+      "app_url": "https://pododala.github.io/pododala/#post-quantum-cryptography"
     }
   ]
 }
