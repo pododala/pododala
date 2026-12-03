@@ -217,6 +217,36 @@
       ],
       "review_state": "needs_review",
       "last_enriched_on": "2026-11-17"
+    },
+    {
+      "path": "wiki/post-quantum-cryptography.md",
+      "publish": true,
+      "order": 178,
+      "id": "post-quantum-cryptography",
+      "title": "양자내성암호(PQC): 개념부터 시스템 전환까지",
+      "category": "IT",
+      "status": "기술 개념·도입 검토",
+      "updated": "2026-12-03",
+      "summary": "양자컴퓨터의 기존 암호 위협, NIST 표준, QKD와의 차이, WEB-WAS-DB 적용 및 암호 민첩성을 설명한다.",
+      "tags": [
+        "보안",
+        "양자내성암호",
+        "PQC",
+        "TLS",
+        "RSA",
+        "ML-KEM",
+        "ML-DSA",
+        "Java"
+      ],
+      "source": "개념 정리 및 NIST 표준 참고·제품별 최신 지원 미검증",
+      "related": [],
+      "aliases": [
+        "양자암호내성",
+        "Post-Quantum Cryptography",
+        "양자내성암호"
+      ],
+      "review_state": "needs_review",
+      "last_enriched_on": "2026-12-03"
     }
   ]
 }
